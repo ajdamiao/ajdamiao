@@ -6,7 +6,7 @@ I'm based in São Paulo, Brazil. 📍
 - 🌱 I’m currently exploring **Artificial Intelligence**, creating **AI agents**, **MCP servers**, and backends with **Python**.  
 - 🛠 Learning **DevOps** tools like **Docker**, **Kubernetes**, **AWS**, and **Terraform** to expand my knowledge.  
 - 💻 In my free time, I develop **mobile apps** using **Flutter** and **Android (Kotlin, Java)**.  
-- 💼 Junior Android Software Engineer at @softdesign.
+- 💼 Mobile Software Engineer at @softdesign.
 
 <p align="center">
   <a href="https://www.linkedin.com/in/damiaojuniordev/">
