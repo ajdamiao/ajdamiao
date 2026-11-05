@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="199" viewBox="0 0 340 199" role="img" aria-label="Top languages for ajdamiao">
+  <title>Top languages for ajdamiao</title>
+  <rect x="1" y="1" width="338" height="197" fill="#fbfaf6" stroke="#1d1c1a" stroke-width="2"/>
+  <rect x="3" y="3" width="334" height="2" fill="#ffffff"/>
+  <rect x="3" y="194" width="334" height="2" fill="#b9b5aa"/>
+  <text x="20" y="32" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" font-weight="700" fill="#1846b8">Top languages</text>
+  <rect x="18" y="40" width="110" height="6" fill="#f2c230"/>
+  <rect x="20" y="52" width="176" height="12" fill="#7F52FF"/>
+  <rect x="196" y="52" width="62" height="12" fill="#ED8B00"/>
+  <rect x="258" y="52" width="41" height="12" fill="#3776AB"/>
+  <rect x="299" y="52" width="10" height="12" fill="#02569B"/>
+  <rect x="309" y="52" width="10" height="12" fill="#7B42BC"/>
+  <rect x="20" y="77" width="10" height="10" fill="#7F52FF"/>
+  <text x="36" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#1d1c1a">Kotlin · 17 repos (59%)</text>
+  <rect x="20" y="95" width="10" height="10" fill="#ED8B00"/>
+  <text x="36" y="103" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#1d1c1a">Java · 6 repos (21%)</text>
+  <rect x="20" y="113" width="10" height="10" fill="#3776AB"/>
+  <text x="36" y="121" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#1d1c1a">Python · 4 repos (14%)</text>
+  <rect x="20" y="131" width="10" height="10" fill="#02569B"/>
+  <text x="36" y="139" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#1d1c1a">Dart · 1 repos (3%)</text>
+  <rect x="20" y="149" width="10" height="10" fill="#7B42BC"/>
+  <text x="36" y="157" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#1d1c1a">HCL · 1 repos (3%)</text>
+  <text x="20" y="183" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#666">Non-fork public repos with a primary language</text>
+</svg>
