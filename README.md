@@ -1,112 +1,87 @@
-```text
-                              .--------------------.
-                              | .----------------. |
-                              | | >_ hello       | |
-                              | |    world       | |
-                              | |                | |
-                              | '----------------' |
-                              '----------.---------'
-                                   _____|_|_____
-                                  /_____________\
+<div align="center">
 
- oooooooooo.                                o8o
- `888'   `Y8b                               `"'
-  888      888  .oooo.   ooo. .oo.  .oo.   oooo   .oooo.    .ooooo.
-  888      888 `P  )88b  `888P"Y88bP"Y88b  `888  `P  )88b  d88' `88b
-  888      888  .oP"888   888   888   888   888   .oP"888  888   888
-  888     d88' d8(  888   888   888   888   888  d8(  888  888   888
- o888bood8P'   `Y888""8o o888o o888o o888o o888o `Y888""8o `Y8bod8P'
+# Hi there, I'm Damião 👋
 
- .-----------------------------------------------------------------------------.
- | (x) (-) (+)                     ~/about.txt                                 |
- |-----------------------------------------------------------------------------|
- |                                                                             |
- | Mobile & AI Developer at SoftDesign · Porto Alegre, Brazil.                 |
- | Kotlin/Android by day. Building RAG pipelines, agents & MCP                 |
- | with Python. Learning Docker, Kubernetes, AWS & Terraform.                  |
- |                                                                             |
- | PT-BR: Dev Mobile e IA em Porto Alegre — Kotlin, Flutter, Python.           |
- | -@ajdamiao                                                                  |
- |                                                                             |
- '-----------------------------------------------------------------------------'
-```
+**Mobile Software Engineer · AI Engineer · Android, Flutter & React Native**
 
-<p><img src="./assets/headings/stack.svg" alt="01 Stack" width="168" height="51"></p>
+<a href="https://www.ajdamiao.com"><img src="https://img.shields.io/badge/Website-1846B8?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/damiaojuniordev/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:ajdamiaocontato@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.instagram.com/ajdamiao/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+</div>
 
-<p>
-  <img src="./assets/icons/lang-kotlin.svg" alt="Kotlin" title="Kotlin" width="60" height="60"
-  ><img src="./assets/icons/lang-android.svg" alt="Android" title="Android" width="60" height="60"
-  ><img src="./assets/icons/lang-java.svg" alt="Java" title="Java" width="60" height="60"
-  ><img src="./assets/icons/lang-flutter.svg" alt="Flutter" title="Flutter" width="60" height="60"
-  ><img src="./assets/icons/lang-python.svg" alt="Python" title="Python" width="60" height="60"
-  ><img src="./assets/icons/lang-docker.svg" alt="Docker" title="Docker" width="60" height="60"
-  ><img src="./assets/icons/lang-aws.svg" alt="AWS" title="AWS" width="60" height="60"
-  ><img src="./assets/icons/lang-terraform.svg" alt="Terraform" title="Terraform" width="60" height="60">
-</p>
+---
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,java,flutter,dart,python,docker,kubernetes,aws,terraform,linux&theme=dark" alt="Skill icons" />
-  </a>
-</p>
+## 🙋‍♂️ About me
 
-<p><img src="./assets/headings/projects.svg" alt="02 Projects" width="222" height="51"></p>
+I'm a mobile software engineer based in **Porto Alegre, Brazil**, with **5+ years of experience** building apps. I started as an Android trainee at SoftDesign in 2021, moved to Flutter in 2024, and today, as a mid-level engineer, I build apps and AI initiatives.
 
-```text
- [01] NetflixCloneAPP     Kotlin · Android · Firebase
-      Netflix-style Android client with auth and catalog UI.
-      → https://github.com/ajdamiao/NetflixCloneAPP
+- 📱 I've shipped **7 apps of my own** to the App Store, Google Play and the web, built end to end: design, architecture and release
+- 🏢 Working at **SoftDesign** since 2021: native Android with Kotlin, then Flutter, now mobile + AI
+- 🤖 Building **AI agents** with Python, CrewAI, MCP and LLMs
+- 🎮 Special move: *connecting businesses to the world with an app*
+- 🌐 More about me at **[ajdamiao.com](https://www.ajdamiao.com)**
 
- [02] AnimeAppFlutter     Dart · Flutter
-      Cross-platform anime browser built with Flutter.
-      → https://github.com/ajdamiao/AnimeAppFlutter
+## 🚀 Featured projects
 
- [03] rag-youtube         Python · LangChain · Qdrant · OpenAI
-      Hands-on RAG pipeline: PDF → chunk → embed → vector search.
-      → https://github.com/ajdamiao/rag-youtube
+### <img src="./assets/apps/gloriora.png" width="32" align="center" />&nbsp; Gloriora
 
- [04] infra-as-code       Terraform · AWS (EC2, ECR)
-      Practice repo for provisioning AWS infra with Terraform.
-      → https://github.com/ajdamiao/infra-as-code
-```
+Catholic Bible, daily liturgy and the Rosary to read, listen and pray every day, ad-free. Built with **React Native** for iOS and Android.
 
-<p>
-  <a href="https://github.com/ajdamiao/NetflixCloneAPP"><img src="https://img.shields.io/badge/NetflixCloneAPP-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="NetflixCloneAPP"></a>
-  <a href="https://github.com/ajdamiao/AnimeAppFlutter"><img src="https://img.shields.io/badge/AnimeAppFlutter-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="AnimeAppFlutter"></a>
-  <a href="https://github.com/ajdamiao/rag-youtube"><img src="https://img.shields.io/badge/rag--youtube-Python%20RAG-3776AB?style=flat-square&logo=python&logoColor=white" alt="rag-youtube"></a>
-  <a href="https://github.com/ajdamiao/infra-as-code"><img src="https://img.shields.io/badge/infra--as--code-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white" alt="infra-as-code"></a>
-</p>
+<a href="https://play.google.com/store/apps/details?id=com.ajdamiao.gloriora"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat&logo=googleplay&logoColor=white" /></a>
 
-<p><img src="./assets/headings/social.svg" alt="03 Links" width="162" height="51"></p>
+---
 
-<p>
-  <a href="https://ajdamiao.com"><img src="./assets/icons/website.svg" alt="Website" title="ajdamiao.com" width="60" height="60"></a
-  ><a href="https://www.linkedin.com/in/damiaojuniordev/"><img src="./assets/icons/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="60" height="60"></a
-  ><a href="https://github.com/ajdamiao"><img src="./assets/icons/github.svg" alt="GitHub" title="GitHub" width="60" height="60"></a>
-</p>
+### <img src="./assets/apps/chaching.png" width="32" align="center" />&nbsp; ChaChing
 
-<p>
-  <a href="https://ajdamiao.com"><img alt="Website" src="https://img.shields.io/badge/website-ajdamiao.com-1846b8?style=flat-square" /></a>
-  <a href="https://www.linkedin.com/in/damiaojuniordev/"><img alt="LinkedIn" src="https://img.shields.io/badge/linkedin-damiaojuniordev-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/ajdamiao"><img alt="GitHub" src="https://img.shields.io/badge/github-ajdamiao-1d1c1a?style=flat-square&logo=github" /></a>
-</p>
+Personal finance: expenses, recurring income and a preview of your financial future. Built with **Flutter** for iOS.
 
-<p><img src="./assets/headings/stats.svg" alt="04 Stats" width="168" height="51"></p>
+<a href="https://apps.apple.com/us/app/chaching-finance-control/id6762918228"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat&logo=apple&logoColor=white" /></a>
 
-<p>
-  <img src="./assets/stats-card.svg" alt="GitHub stats" height="145" />
-  <img src="./assets/top-langs.svg" alt="Top languages" height="185" />
-</p>
+---
 
-<!--
-  Fallback if you prefer live cards later (official host was paused on 2026-11-04):
-  https://github-readme-stats.vercel.app/api?username=ajdamiao&show_icons=true&theme=dark&hide_border=true
--->
+### <img src="./assets/apps/run-doodle.png" width="32" align="center" />&nbsp; Run Doodle
 
-```text
- ajdamiao@github ~ % exit
- logout
- Saving session...completed.
+Tracks runs with GPS and turns the route into a hand-drawn doodle to save and share. Built with **Flutter** for iOS and Android.
 
- [Process completed]▌
-```
+<a href="https://rundoodle.ajdamiao.com"><img src="https://img.shields.io/badge/Website-4338CA?style=flat&logo=googlechrome&logoColor=white" /></a>
+
+---
+
+### <img src="./assets/apps/pillio.png" width="32" align="center" />&nbsp; Pillio
+
+Medication reminders with flexible schedules and dose history, so you never miss one. Built with **Flutter** for Android.
+
+<a href="https://pillio.ajdamiao.com"><img src="https://img.shields.io/badge/Website-5BC3E9?style=flat&logo=googlechrome&logoColor=white" /></a>
+
+---
+
+### <img src="./assets/apps/instagrid.png" width="32" align="center" />&nbsp; InstaGrid
+
+Organize and preview your Instagram grid before posting by rearranging your feed. Built with **Flutter** for iOS, Android and the web.
+
+<a href="https://instagrid.ajdamiao.com/"><img src="https://img.shields.io/badge/Website-242424?style=flat&logo=googlechrome&logoColor=white" /></a>
+
+---
+
+### <img src="./assets/apps/cubiq.png" width="32" align="center" />&nbsp; Cubiq
+
+Casual block puzzle: combine pieces, clear the board and chain combos. Built with **Flutter** for Android.
+
+<a href="https://play.google.com/store/apps/details?id=cubiq.ajdamiao.com"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat&logo=googleplay&logoColor=white" /></a>
+
+---
+
+### <img src="./assets/apps/shopping-das-unhas.png" width="32" align="center" />&nbsp; Shopping das Unhas
+
+Online store for nail and eyelash extension products, with deals one tap away. Built with **Flutter** for Android.
+
+<a href="https://play.google.com/store/apps/details?id=com.ajdamiao.shopping_das_unhas"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat&logo=googleplay&logoColor=white" /></a>
+
+<!-- Para adicionar um novo projeto, copie um dos blocos acima (do ### até o badge) e coloque o ícone em assets/apps/ -->
+
+## 🛠️ Tech stack
+
+<img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,flutter,dart,react,python,docker,kubernetes,terraform,firebase,figma" />
+
+💬 **Let's connect!** I'm always happy to talk about mobile development, AI agents and new opportunities.
