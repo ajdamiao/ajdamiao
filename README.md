@@ -24,14 +24,6 @@ I'm a mobile software engineer based in **Porto Alegre, Brazil**, with **5+ year
 
 ## 🚀 Featured projects
 
-### <img src="./assets/apps/gloriora.png" width="32" align="center" />&nbsp; Gloriora
-
-Catholic Bible, daily liturgy and the Rosary to read, listen and pray every day, ad-free. Built with **React Native** for iOS and Android.
-
-<a href="https://play.google.com/store/apps/details?id=com.ajdamiao.gloriora"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat&logo=googleplay&logoColor=white" /></a>
-
----
-
 ### <img src="./assets/apps/chaching.png" width="32" align="center" />&nbsp; ChaChing
 
 Personal finance: expenses, recurring income and a preview of your financial future. Built with **Flutter** for iOS.
